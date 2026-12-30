@@ -1,0 +1,8 @@
+# UTF-8 translations
+Settings タブで計算してから実行してください。=Please calculate it in the Settings tab and then run it.
+Unicode Private Use Area (U+E000〜) に順番に割り当てられます。=Allocated in order to Unicode Private Use Area (U+E000~).
+レンダリング後に各ブロックの詳細がここに表示されます=Details of each block are displayed here after rendering
+例:=Example:
+有効にしたブロックサイズの全組み合わせが生成されます。=All combinations of enabled block sizes will be generated.
+生成後にテキストをFaarao表記で入力するとキャンバスにプレビューされます。=After generation, enter text in Faarao notation and it will be previewed on the canvas.
+生成済みのグリフ一覧。クリックで詳細。=List of generated glyphs. Click for details.
